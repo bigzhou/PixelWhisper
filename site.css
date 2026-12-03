@@ -16,3 +16,73 @@
 .battle figcaption{padding:8px 4px 4px;color:#fff;font-size:9px;font-weight:600;letter-spacing:1.7px;text-align:center}
 @media(max-width:950px){.battle{grid-template-columns:1fr 220px;padding:30px;gap:28px}.battle .game-screen{width:220px}.battle .game-detail{display:block}}
 @media(max-width:700px){.battle{grid-template-columns:1fr;gap:28px;padding:28px}.battle .game-description{gap:24px}.battle .game-screen{justify-self:center;width:min(100%,280px)}.battle .game-description h3{font-size:39px}.battle .game-description p:not(.game-category){font-size:14px}}
+
+.arcade-section {
+  margin-top: 28px;
+  padding: clamp(18px, 4vw, 40px);
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  background: #e6e9d8;
+}
+
+.arcade-section h3 {
+  font-size: clamp(27px, 4vw, 40px);
+  line-height: 1.15;
+  letter-spacing: -.03em;
+}
+
+.arcade-section > p {
+  margin-top: 10px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.arcade-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 24px 16px;
+  list-style: none;
+  padding: 0;
+  margin: 26px 0 0;
+}
+
+.arcade-game a {
+  display: block;
+  border-radius: 13px;
+  overflow: hidden;
+  background: var(--ink);
+}
+
+.arcade-game a:hover {
+  box-shadow: 0 0 0 2px var(--green);
+}
+
+.arcade-game img {
+  width: 100%;
+  height: auto;
+}
+
+.arcade-game figcaption {
+  margin-top: 10px;
+  font-size: .95rem;
+  line-height: 1.4;
+  font-weight: 650;
+}
+
+@media (max-width: 950px) {
+  .arcade-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .arcade-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 440px) {
+  .arcade-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
